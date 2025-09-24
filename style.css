@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #ffe4e1, #ffc0cb, #f8bbd0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background-color: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 105, 180, 0.3);
+}
+
+input, button {
+  padding: 10px;
+  font-size: 16px;
+  margin: 10px;
+  border-radius: 8px;
+  border: 1px solid #ff69b4;
+}
+
+button {
+  background-color: #ff69b4;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff85c1;
+}
+
+.heart-container {
+  position: relative;
+  margin-top: 30px;
+  height: 150px;
+}
+
+.heart {
+  width: 120px;
+  position: absolute;
+  top: 0;
+  transition: all 1s ease;
+}
+
+#heartLeft {
+  left: 0;
+}
+
+#heartRight {
+  right: 0;
+}
